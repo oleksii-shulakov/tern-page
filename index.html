@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TERN — autonomous solar catamaran</title>
+<meta name="description" content="TERN is an autonomous, solar-powered catamaran built to go where crews can't. Seeking partners, test-range access and grant funding.">
+<meta property="og:title" content="TERN — autonomous solar catamaran">
+<meta property="og:description" content="An autonomous, solar-powered catamaran. The sea, unattended.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+html{scroll-behavior:smooth}
+a{color:#2997FF;text-decoration:none}a:hover{color:#5DB0FF;text-decoration:underline}
+.tn-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.tn-select option{background:#1D1D1F;color:#F5F5F7}
+@media (max-width:760px){.tn-links,.tn-navcta{display:none!important}h1,h2,h3{overflow-wrap:break-word}}
+@keyframes tn-rise{from{transform:translateY(160px)}to{transform:translateY(0)}}
+@keyframes tn-fade{from{opacity:0}to{opacity:1}}
+@keyframes tn-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+.tn-sun{animation:tn-rise 2.8s cubic-bezier(.16,.84,.3,1) both}
+.tn-glow{animation:tn-fade 1.6s ease 1.4s both}
+.tn-boat{animation:tn-bob 5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.tn-sun,.tn-glow,.tn-boat{animation:none!important}}
+</style>
+</head>
+<body>
+<div  style="background: #000000; color: #F5F5F7; font-family: 'Inter', -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; min-width: 0">
+
+  <!-- NAV -->
+  <nav aria-label="Main" style="position: sticky; top: 0; z-index: 10; background: rgba(0,0,0,0.78); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid rgba(255,255,255,0.08)">
+    <div style="max-width: 1080px; margin: 0 auto; padding: 0 20px; min-height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+      <a href="#top" style="font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.18em; color: #F5F5F7; text-decoration: none; padding: 12px 0">TERN</a>
+      <div style="display: flex; align-items: center; gap: 12px 24px; font-size: 13px">
+        <div class="tn-links" style="display: flex; align-items: center; gap: 24px">
+          <a href="#story" style="color: #D2D2D7; text-decoration: none; padding: 14px 0"><span data-i18n="navStory">Story</span></a>
+          <a href="#platform" style="color: #D2D2D7; text-decoration: none; padding: 14px 0"><span data-i18n="navPlatform">Platform</span></a>
+          <a href="#mission" style="color: #D2D2D7; text-decoration: none; padding: 14px 0"><span data-i18n="navMission">Mission</span></a>
+          <a href="#uses" style="color: #D2D2D7; text-decoration: none; padding: 14px 0"><span data-i18n="navUses">Applications</span></a>
+        </div>
+        <label for="tn-lang" class="tn-sr"><span data-i18n="langLabel">Language</span></label>
+        <select id="tn-lang" class="tn-select" style="background: transparent; color: #D2D2D7; border: 1px solid rgba(255,255,255,0.22); border-radius: 980px; padding: 0 12px; height: 36px; font: inherit; font-size: 13px; cursor: pointer">
+          <option value="en">English</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+          <option value="uk">Українська</option>
+        </select>
+        <a href="#partner" class="tn-navcta" style="background: #FF9F45; color: #000000; text-decoration: none; font-weight: 600; padding: 0 16px; height: 36px; border-radius: 980px; display: inline-flex; align-items: center; white-space: nowrap"><span data-i18n="navPartner">Partner with us</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="top" style="padding: 96px 24px 0; text-align: center; overflow: hidden">
+    <p style="margin: 0 0 18px; font-size: 21px; font-weight: 600; color: #FF9F45"><span data-i18n="heroEyebrow">Introducing TERN-0</span></p>
+    <h1 style="margin: 0 auto; max-width: 1100px; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(52px, 10vw, 136px); line-height: 0.98; letter-spacing: -0.035em; color: #F5F5F7; white-space: pre-line"><span data-i18n="heroTitle">The sea.
+Unattended.</span></h1>
+    <p style="margin: 28px auto 0; max-width: 660px; font-size: clamp(19px, 2vw, 24px); line-height: 1.4; color: #A1A1A6"><span data-i18n="heroSub">An autonomous, solar-powered catamaran. Built in Plymouth to go where crews can’t — and keep going.</span></p>
+    <div style="margin-top: 36px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 32px">
+      <a href="#partner" style="background: #F5F5F7; color: #000000; text-decoration: none; font-weight: 600; font-size: 17px; padding: 14px 28px; border-radius: 980px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center"><span data-i18n="heroCta">Partner with us</span></a>
+      <a href="#mission" style="font-size: 19px; color: #2997FF; padding: 12px 0"><span data-i18n="heroLink">See the mission ›</span></a>
+    </div>
+
+    <!-- abstract horizon: the sun rises behind the vessel -->
+    <div style="max-width: 1280px; margin: 48px auto 0">
+      <svg viewBox="0 120 1200 360" style="display: block; width: max(100%, 760px); margin-left: 50%; transform: translateX(-50%)" aria-hidden="true">
+        <defs>
+          <clipPath id="tn-sky"><rect x="0" y="0" width="1200" height="330"></rect></clipPath>
+          <clipPath id="tn-sea"><rect x="0" y="331" width="1200" height="190"></rect></clipPath>
+        </defs>
+        <g clip-path="url(#tn-sky)">
+          <circle class="tn-sun" cx="600" cy="330" r="170" fill="#FF9F45"></circle>
+        </g>
+        <g class="tn-glow" clip-path="url(#tn-sea)" fill="#FF9F45">
+          <rect x="450" y="342" width="300" height="5" rx="2.5" opacity="0.55"></rect>
+          <rect x="480" y="360" width="240" height="4" rx="2" opacity="0.42"></rect>
+          <rect x="510" y="378" width="180" height="4" rx="2" opacity="0.32"></rect>
+          <rect x="535" y="396" width="130" height="3" rx="1.5" opacity="0.24"></rect>
+          <rect x="560" y="414" width="80" height="3" rx="1.5" opacity="0.17"></rect>
+          <rect x="580" y="432" width="40" height="2" rx="1" opacity="0.12"></rect>
+        </g>
+        <line x1="0" y1="330.5" x2="1200" y2="330.5" stroke="#F5F5F7" stroke-opacity="0.35" stroke-width="1"></line>
+        <g class="tn-glow" stroke="#F5F5F7" stroke-linecap="round" fill="none">
+          <line x1="300" y1="331" x2="560" y2="331" stroke-opacity="0.12" stroke-width="2"></line>
+          <line x1="420" y1="336" x2="566" y2="333" stroke-opacity="0.18" stroke-width="1.5"></line>
+          <line x1="470" y1="341" x2="570" y2="335" stroke-opacity="0.14" stroke-width="1.2"></line>
+        </g>
+        <g class="tn-boat" fill="#000000">
+          <path d="M566 330 L572 318 L684 318 L700 330 Z"></path>
+          <rect x="584" y="309" width="84" height="5" rx="1.5"></rect>
+          <rect x="588" y="314" width="3" height="5"></rect>
+          <rect x="660" y="314" width="3" height="5"></rect>
+          <rect x="614" y="284" width="3" height="26"></rect>
+          <circle cx="615.5" cy="281" r="5"></circle>
+        </g>
+      </svg>
+    </div>
+  </header>
+
+  <!-- STORY (light) -->
+  <section id="story" style="background: #F5F5F7; color: #1D1D1F; padding: clamp(96px, 12vw, 160px) 24px">
+    <div style="max-width: 980px; margin: 0 auto; text-align: center">
+      <p style="margin: 0 0 16px; font-size: 17px; font-weight: 600; color: #6E6E73"><span data-i18n="storyEyebrow">Why “Tern”</span></p>
+      <h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(38px, 6vw, 80px); line-height: 1.04; letter-spacing: -0.03em"><span data-i18n="storyTitle">Named after the bird that crosses oceans.</span></h2>
+      <p style="margin: 32px auto 0; max-width: 720px; font-size: clamp(19px, 2vw, 24px); line-height: 1.5; color: #424245"><span data-i18n="storyBody">The Arctic tern makes the longest migration of any animal — pole to pole, every year, on little more than wind and sunlight. TERN is built on the same idea: light, patient, and powered by what the sky gives it.</span></p>
+      <p style="margin: 28px 0 0; font-size: 15px; color: #6E6E73"><span data-i18n="storyNote">In Ukrainian — Крячок.</span></p>
+    </div>
+  </section>
+
+  <!-- BIG NUMBERS -->
+  <section aria-label="TERN" style="padding: clamp(88px, 12vw, 160px) 16px; text-align: center">
+    <div style="max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <span style="font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(72px, 12vw, 160px); line-height: 1; letter-spacing: -0.05em; color: #F5F5F7">2</span>
+        <span style="font-size: clamp(15px, 1.6vw, 21px); color: #A1A1A6"><span data-i18n="numHulls">hulls</span></span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <span style="font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(72px, 12vw, 160px); line-height: 1; letter-spacing: -0.05em; color: #F5F5F7">2</span>
+        <span style="font-size: clamp(15px, 1.6vw, 21px); color: #A1A1A6"><span data-i18n="numThrusters">thrusters</span></span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <span style="font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(72px, 12vw, 160px); line-height: 1; letter-spacing: -0.05em; color: #FF9F45">0</span>
+        <span style="font-size: clamp(15px, 1.6vw, 21px); color: #A1A1A6"><span data-i18n="numCrew">crew</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATFORM -->
+  <section id="platform" style="padding: 0 24px clamp(96px, 12vw, 160px)">
+    <div style="max-width: 1080px; margin: 0 auto">
+      <div>
+        <p style="margin: 0 0 12px; font-size: 17px; font-weight: 600; color: #FF9F45"><span data-i18n="platEyebrow">Platform</span></p>
+        <h2 style="margin: 0 0 56px; max-width: 820px; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(38px, 6vw, 72px); line-height: 1.04; letter-spacing: -0.03em; color: #F5F5F7; white-space: pre-line"><span data-i18n="platTitle">Small hull.
+Big horizon.</span></h2>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+
+        <div style="background: #111113; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 16px; min-height: 340px; box-sizing: border-box">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FF9F45" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em; color: #F5F5F7; white-space: pre-line"><span data-i18n="c1t">Sunlight in.
+Miles out.</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #A1A1A6"><span data-i18n="c1b">An onboard solar array recharges the battery while it sails. Every sunrise is a refuel.</span></p>
+          <p style="margin: auto 0 0; font-size: 15px; font-weight: 600; color: #F5F5F7"><span data-i18n="c1s">200 W solar · 1 kWh battery</span></p>
+        </div>
+
+        <div style="background: #111113; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 16px; min-height: 340px; box-sizing: border-box">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FF9F45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="18" r="2"></circle><circle cx="19" cy="6" r="2"></circle><path d="M7 18h6a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h6"></path></svg>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em; color: #F5F5F7; white-space: pre-line"><span data-i18n="c2t">It finds
+its own way.</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #A1A1A6"><span data-i18n="c2b">A full marine autopilot with GPS and compass. Draw the route, press go, and it holds the line.</span></p>
+          <p style="margin: auto 0 0; font-size: 15px; font-weight: 600; color: #F5F5F7"><span data-i18n="c2s">Waypoint missions · return-to-home</span></p>
+        </div>
+
+        <div style="background: #111113; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 16px; min-height: 340px; box-sizing: border-box">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FF9F45" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em; color: #F5F5F7; white-space: pre-line"><span data-i18n="c3t">Sees what’s
+ahead.</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #A1A1A6"><span data-i18n="c3b">Lidar-based obstacle avoidance lets it steer around buoys, boats and debris on its own.</span></p>
+          <p style="margin: auto 0 0; font-size: 15px; font-weight: 600; color: #F5F5F7"><span data-i18n="c3s">In development</span></p>
+        </div>
+
+        <div style="background: #111113; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 16px; min-height: 340px; box-sizing: border-box">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FF9F45" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12a7 7 0 0 1 14 0M8.5 12a3.5 3.5 0 0 1 7 0"></path><circle cx="12" cy="12" r="1"></circle><path d="M12 13v8"></path></svg>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em; color: #F5F5F7; white-space: pre-line"><span data-i18n="c4t">Never out
+of reach.</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #A1A1A6"><span data-i18n="c4b">Long-range radio near shore. Satellite and cellular links for open water. Always one tap from home.</span></p>
+          <p style="margin: auto 0 0; font-size: 15px; font-weight: 600; color: #F5F5F7"><span data-i18n="c4s">Radio · LTE · Satellite</span></p>
+        </div>
+
+        <div style="background: #111113; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 16px; min-height: 340px; box-sizing: border-box">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FF9F45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="2.5" width="5" height="19" rx="2.5"></rect><rect x="15.5" y="2.5" width="5" height="19" rx="2.5"></rect><path d="M8.5 8h7M8.5 16h7"></path></svg>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em; color: #F5F5F7; white-space: pre-line"><span data-i18n="c5t">Two hulls.
+Two hearts.</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #A1A1A6"><span data-i18n="c5b">One thruster and one battery pack in each hull. Balanced, redundant, and shrouded against weed and debris.</span></p>
+          <p style="margin: auto 0 0; font-size: 15px; font-weight: 600; color: #F5F5F7"><span data-i18n="c5s">Twin electric drive</span></p>
+        </div>
+
+        <div style="background: #111113; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 16px; min-height: 340px; box-sizing: border-box">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FF9F45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l8.5 4.75v9.5L12 21.5l-8.5-4.75v-9.5z"></path><path d="M3.5 7.25L12 12l8.5-4.75M12 12v9.5"></path></svg>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em; color: #F5F5F7; white-space: pre-line"><span data-i18n="c6t">Room for
+your payload.</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #A1A1A6"><span data-i18n="c6b">Sensors, samplers, cameras. TERN is the boat; the mission is yours.</span></p>
+          <p style="margin: auto 0 0; font-size: 15px; font-weight: 600; color: #F5F5F7"><span data-i18n="c6s">Payload: [CAPACITY]</span></p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILT DIFFERENTLY (light) -->
+  <section aria-labelledby="built" style="background: #F5F5F7; color: #1D1D1F; padding: clamp(96px, 12vw, 160px) 24px">
+    <div style="max-width: 1080px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center">
+      <div style="flex: 1 1 420px; min-width: 0">
+        <p style="margin: 0 0 12px; font-size: 17px; font-weight: 600; color: #6E6E73"><span data-i18n="builtEyebrow">Built differently</span></p>
+        <h2 id="built" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(38px, 6vw, 72px); line-height: 1.04; letter-spacing: -0.03em; white-space: pre-line"><span data-i18n="builtTitle">Printed.
+Sealed.
+Repeated.</span></h2>
+      </div>
+      <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 21px; line-height: 1.5; color: #424245"><span data-i18n="builtP1">Every hull starts life on a 3D printer, section by section, then gets sealed in epoxy. Next comes a reusable mould — so each TERN is faster to build than the last.</span></p>
+        <p style="margin: 0; font-size: 21px; line-height: 1.5; color: #424245"><span data-i18n="builtP2">Iterate in days, not seasons.</span></p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+          <span style="background: #1D1D1F; color: #F5F5F7; font-size: 15px; font-weight: 600; padding: 10px 18px; border-radius: 980px"><span data-i18n="pill0">TERN-0 · prototype</span></span>
+          <span style="background: #FFFFFF; color: #1D1D1F; font-size: 15px; font-weight: 600; padding: 10px 18px; border-radius: 980px; border: 1px solid #D2D2D7"><span data-i18n="pill1">TERN-1 · next</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section id="mission" style="padding: clamp(96px, 12vw, 160px) 24px">
+    <div style="max-width: 1080px; margin: 0 auto">
+      <div>
+        <p style="margin: 0 0 12px; font-size: 17px; font-weight: 600; color: #FF9F45"><span data-i18n="misEyebrow">Mission</span></p>
+        <h2 style="margin: 0 0 72px; max-width: 900px; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(38px, 6vw, 72px); line-height: 1.04; letter-spacing: -0.03em; color: #F5F5F7"><span style="display: block; white-space: pre-line"><span data-i18n="misTitle">First the lake.
+Then the coast.</span></span><span style="display: block; color: #FF9F45"><span data-i18n="misTitleAccent">Then the Atlantic.</span></span></h2>
+      </div>
+
+      <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px 24px">
+        <li style="display: flex; flex-direction: column; gap: 14px">
+          <div style="height: 4px; border-radius: 2px; background: #FF9F45"></div>
+          <span style="font-size: 15px; font-weight: 600; color: #FF9F45"><span data-i18n="s1l">01 · Now</span></span>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 28px; letter-spacing: -0.02em; color: #F5F5F7"><span data-i18n="s1t">Inland water</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #A1A1A6"><span data-i18n="s1b">Sheltered trials. Navigation, power and links proven where it’s calm.</span></p>
+        </li>
+        <li style="display: flex; flex-direction: column; gap: 14px">
+          <div style="height: 4px; border-radius: 2px; background: #3A3A3C"></div>
+          <span style="font-size: 15px; font-weight: 600; color: #A1A1A6"><span data-i18n="s2l">02 · Next</span></span>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 28px; letter-spacing: -0.02em; color: #F5F5F7"><span data-i18n="s2t">Coastal waters</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #A1A1A6"><span data-i18n="s2b">Swell, tide and traffic. Multi-day missions off the Devon coast.</span></p>
+        </li>
+        <li style="display: flex; flex-direction: column; gap: 14px">
+          <div style="height: 4px; border-radius: 2px; background: #3A3A3C"></div>
+          <span style="font-size: 15px; font-weight: 600; color: #A1A1A6"><span data-i18n="s3l">03 · The horizon</span></span>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 28px; letter-spacing: -0.02em; color: #F5F5F7"><span data-i18n="s3t">Ocean crossing</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #A1A1A6"><span data-i18n="s3b">Plymouth to the far side of the Atlantic. No crew. No fuel. Just sun.</span></p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- APPLICATIONS (light) -->
+  <section id="uses" style="background: #F5F5F7; color: #1D1D1F; padding: clamp(96px, 12vw, 160px) 24px">
+    <div style="max-width: 1080px; margin: 0 auto">
+      <h2 style="margin: 0 0 56px; max-width: 860px; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(38px, 6vw, 72px); line-height: 1.04; letter-spacing: -0.03em"><span data-i18n="usesTitle">Made for the work no one wants to sit through.</span></h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 48px 40px; display: flex; flex-direction: column; gap: 16px">
+          <p style="margin: 0; font-size: 15px; font-weight: 600; color: #6E6E73"><span data-i18n="sciL">Science</span></p>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 32px; line-height: 1.12; letter-spacing: -0.02em; white-space: pre-line"><span data-i18n="sciT">Weeks of data.
+Zero seasickness.</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #424245"><span data-i18n="sciB">Water sampling, seabed and coastline mapping, long-duration environmental monitoring — at a fraction of the cost of a crewed vessel.</span></p>
+        </div>
+        <div style="background: #FFFFFF; border-radius: 28px; padding: 48px 40px; display: flex; flex-direction: column; gap: 16px">
+          <p style="margin: 0; font-size: 15px; font-weight: 600; color: #6E6E73"><span data-i18n="defL">Defence &amp; security</span></p>
+          <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 32px; line-height: 1.12; letter-spacing: -0.02em; white-space: pre-line"><span data-i18n="defT">Quiet.
+Persistent. Present.</span></h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #424245"><span data-i18n="defB">Patrol, surveillance and maritime awareness for coastal waters — a small, electric presence that doesn’t need to come home at night.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="partner" style="padding: clamp(112px, 14vw, 200px) 24px; text-align: center">
+    <div style="max-width: 1000px; margin: 0 auto">
+      <h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(44px, 8vw, 104px); line-height: 1; letter-spacing: -0.04em; color: #F5F5F7; white-space: pre-line"><span data-i18n="ctaTitle">Help it reach
+the horizon.</span></h2>
+      <p style="margin: 32px auto 0; max-width: 640px; font-size: clamp(19px, 2vw, 24px); line-height: 1.45; color: #A1A1A6"><span data-i18n="ctaBody">We’re looking for partners, test-range access and grant funding to take TERN from the lake to the open sea.</span></p>
+      <div style="margin-top: 40px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 32px">
+        <a href="mailto:[CONTACT EMAIL]" style="background: #FF9F45; color: #000000; text-decoration: none; font-weight: 600; font-size: 17px; padding: 14px 32px; border-radius: 980px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center"><span data-i18n="ctaButton">Get in touch</span></a>
+        <span style="font-size: 17px; color: #A1A1A6">[CONTACT EMAIL]</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="border-top: 1px solid #1D1D1F; padding: 28px 24px 40px">
+    <div style="max-width: 1080px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-size: 13px; color: #86868B">
+      <span><span style="font-weight: 700; letter-spacing: 0.18em; color: #D2D2D7">TERN</span>  ·  <span data-i18n="footTagline">Autonomous surface vessel</span></span>
+      <span><span data-i18n="footPlace">Plymouth, United Kingdom</span> · © 2026</span>
+    </div>
+  </footer>
+
+</div>
+<script>
+var TN_I18N = {"en": {"langLabel": "Language", "navStory": "Story", "navPlatform": "Platform", "navMission": "Mission", "navUses": "Applications", "navPartner": "Partner with us", "heroEyebrow": "Introducing TERN-0", "heroTitle": "The sea.\nUnattended.", "heroSub": "An autonomous, solar-powered catamaran. Built in Plymouth to go where crews can’t — and keep going.", "heroCta": "Partner with us", "heroLink": "See the mission ›", "storyEyebrow": "Why “Tern”", "storyTitle": "Named after the bird that crosses oceans.", "storyBody": "The Arctic tern makes the longest migration of any animal — pole to pole, every year, on little more than wind and sunlight. TERN is built on the same idea: light, patient, and powered by what the sky gives it.", "storyNote": "In Ukrainian — Крячок.", "numHulls": "hulls", "numThrusters": "thrusters", "numCrew": "crew", "platEyebrow": "Platform", "platTitle": "Small hull.\nBig horizon.", "c1t": "Sunlight in.\nMiles out.", "c1b": "An onboard solar array recharges the battery while it sails. Every sunrise is a refuel.", "c1s": "200 W solar · 1 kWh battery", "c2t": "It finds\nits own way.", "c2b": "A full marine autopilot with GPS and compass. Draw the route, press go, and it holds the line.", "c2s": "Waypoint missions · return-to-home", "c3t": "Sees what’s\nahead.", "c3b": "Lidar-based obstacle avoidance lets it steer around buoys, boats and debris on its own.", "c3s": "In development", "c4t": "Never out\nof reach.", "c4b": "Long-range radio near shore. Satellite and cellular links for open water. Always one tap from home.", "c4s": "Radio · LTE · Satellite", "c5t": "Two hulls.\nTwo hearts.", "c5b": "One thruster and one battery pack in each hull. Balanced, redundant, and shrouded against weed and debris.", "c5s": "Twin electric drive", "c6t": "Room for\nyour payload.", "c6b": "Sensors, samplers, cameras. TERN is the boat; the mission is yours.", "c6s": "Payload: [CAPACITY]", "builtEyebrow": "Built differently", "builtTitle": "Printed.\nSealed.\nRepeated.", "builtP1": "Every hull starts life on a 3D printer, section by section, then gets sealed in epoxy. Next comes a reusable mould — so each TERN is faster to build than the last.", "builtP2": "Iterate in days, not seasons.", "pill0": "TERN-0 · prototype", "pill1": "TERN-1 · next", "misEyebrow": "Mission", "misTitle": "First the lake.\nThen the coast.", "misTitleAccent": "Then the Atlantic.", "s1l": "01 · Now", "s1t": "Inland water", "s1b": "Sheltered trials. Navigation, power and links proven where it’s calm.", "s2l": "02 · Next", "s2t": "Coastal waters", "s2b": "Swell, tide and traffic. Multi-day missions off the Devon coast.", "s3l": "03 · The horizon", "s3t": "Ocean crossing", "s3b": "Plymouth to the far side of the Atlantic. No crew. No fuel. Just sun.", "usesTitle": "Made for the work no one wants to sit through.", "sciL": "Science", "sciT": "Weeks of data.\nZero seasickness.", "sciB": "Water sampling, seabed and coastline mapping, long-duration environmental monitoring — at a fraction of the cost of a crewed vessel.", "defL": "Defence & security", "defT": "Quiet.\nPersistent. Present.", "defB": "Patrol, surveillance and maritime awareness for coastal waters — a small, electric presence that doesn’t need to come home at night.", "ctaTitle": "Help it reach\nthe horizon.", "ctaBody": "We’re looking for partners, test-range access and grant funding to take TERN from the lake to the open sea.", "ctaButton": "Get in touch", "footTagline": "Autonomous surface vessel", "footPlace": "Plymouth, United Kingdom"}, "de": {"langLabel": "Sprache", "navStory": "Geschichte", "navPlatform": "Plattform", "navMission": "Mission", "navUses": "Einsatz", "navPartner": "Partner werden", "heroEyebrow": "Wir stellen vor: TERN-0", "heroTitle": "Das Meer.\nOhne Crew.", "heroSub": "Ein autonomer, solarbetriebener Katamaran. Gebaut in Plymouth, um dorthin zu fahren, wo keine Crew hinkommt – und einfach weiterzufahren.", "heroCta": "Partner werden", "heroLink": "Zur Mission ›", "storyEyebrow": "Warum „Tern“", "storyTitle": "Benannt nach dem Vogel, der Ozeane überquert.", "storyBody": "Die Küstenseeschwalbe legt die längste Wanderung aller Tiere zurück – jedes Jahr von Pol zu Pol, fast nur mit Wind und Sonnenlicht. TERN folgt derselben Idee: leicht, ausdauernd und angetrieben von dem, was der Himmel hergibt.", "storyNote": "Auf Ukrainisch: Крячок.", "numHulls": "Rümpfe", "numThrusters": "Antriebe", "numCrew": "Crew", "platEyebrow": "Plattform", "platTitle": "Kleiner Rumpf.\nGroßer Horizont.", "c1t": "Sonne rein.\nMeilen raus.", "c1b": "Ein Solarmodul an Bord lädt die Batterie während der Fahrt. Jeder Sonnenaufgang ist ein Tankstopp.", "c1s": "200 W Solar · 1 kWh Batterie", "c2t": "Findet seinen\nWeg allein.", "c2b": "Ein vollwertiger Autopilot mit GPS und Kompass. Route zeichnen, starten – und er hält Kurs.", "c2s": "Wegpunkt-Missionen · Rückkehr zum Start", "c3t": "Sieht, was\nvor ihm liegt.", "c3b": "Lidar-gestützte Hinderniserkennung steuert selbstständig um Bojen, Boote und Treibgut herum.", "c3s": "In Entwicklung", "c4t": "Immer\nerreichbar.", "c4b": "Funk mit großer Reichweite in Küstennähe. Satellit und Mobilfunk auf offener See. Immer nur einen Tipp entfernt.", "c4s": "Funk · LTE · Satellit", "c5t": "Zwei Rümpfe.\nZwei Herzen.", "c5b": "In jedem Rumpf ein Antrieb und ein Akkupack. Ausgewogen, redundant und gegen Seegras und Treibgut geschützt.", "c5s": "Elektrischer Doppelantrieb", "c6t": "Platz für\nIhre Nutzlast.", "c6b": "Sensoren, Probennehmer, Kameras. TERN ist das Boot – die Mission gehört Ihnen.", "c6s": "Nutzlast: [CAPACITY]", "builtEyebrow": "Anders gebaut", "builtTitle": "Gedruckt.\nVersiegelt.\nWiederholt.", "builtP1": "Jeder Rumpf entsteht Abschnitt für Abschnitt im 3D-Drucker und wird dann mit Epoxidharz versiegelt. Als Nächstes kommt eine wiederverwendbare Form – damit jeder TERN schneller entsteht als der letzte.", "builtP2": "Iterieren in Tagen, nicht in Jahreszeiten.", "pill0": "TERN-0 · Prototyp", "pill1": "TERN-1 · als Nächstes", "misEyebrow": "Mission", "misTitle": "Erst der See.\nDann die Küste.", "misTitleAccent": "Dann der Atlantik.", "s1l": "01 · Jetzt", "s1t": "Binnengewässer", "s1b": "Tests in geschützten Gewässern. Navigation, Energie und Funk – erprobt, wo es ruhig ist.", "s2l": "02 · Als Nächstes", "s2t": "Küstengewässer", "s2b": "Dünung, Gezeiten und Verkehr. Mehrtägige Missionen vor der Küste Devons.", "s3l": "03 · Der Horizont", "s3t": "Ozeanüberquerung", "s3b": "Von Plymouth ans andere Ufer des Atlantiks. Keine Crew. Kein Treibstoff. Nur Sonne.", "usesTitle": "Gemacht für Arbeit, bei der niemand dabeisitzen will.", "sciL": "Wissenschaft", "sciT": "Wochenlang Daten.\nNull Seekrankheit.", "sciB": "Wasserproben, Kartierung von Meeresboden und Küste, Umweltmonitoring über lange Zeiträume – zu einem Bruchteil der Kosten eines bemannten Schiffs.", "defL": "Verteidigung & Sicherheit", "defT": "Leise.\nAusdauernd. Präsent.", "defB": "Patrouille, Überwachung und maritimes Lagebild für Küstengewässer – eine kleine, elektrische Präsenz, die nachts nicht nach Hause muss.", "ctaTitle": "Gemeinsam\nzum Horizont.", "ctaBody": "Wir suchen Partner, Zugang zu Testgebieten und Fördermittel, um TERN vom See aufs offene Meer zu bringen.", "ctaButton": "Kontakt aufnehmen", "footTagline": "Autonomes Überwasserfahrzeug", "footPlace": "Plymouth, Vereinigtes Königreich"}, "fr": {"langLabel": "Langue", "navStory": "Histoire", "navPlatform": "Plateforme", "navMission": "Mission", "navUses": "Applications", "navPartner": "Devenir partenaire", "heroEyebrow": "Voici TERN-0", "heroTitle": "La mer.\nSans équipage.", "heroSub": "Un catamaran autonome à énergie solaire. Conçu à Plymouth pour aller là où les équipages ne vont pas — et continuer.", "heroCta": "Devenir partenaire", "heroLink": "Découvrir la mission ›", "storyEyebrow": "Pourquoi « Tern »", "storyTitle": "Baptisé d’après l’oiseau qui traverse les océans.", "storyBody": "La sterne arctique accomplit la plus longue migration du règne animal — d’un pôle à l’autre, chaque année, portée presque uniquement par le vent et le soleil. TERN repose sur la même idée : léger, endurant, et alimenté par ce que le ciel lui donne.", "storyNote": "En ukrainien : Крячок.", "numHulls": "coques", "numThrusters": "propulseurs", "numCrew": "équipage", "platEyebrow": "Plateforme", "platTitle": "Petite coque.\nGrand horizon.", "c1t": "Le soleil entre.\nLes milles défilent.", "c1b": "Un panneau solaire embarqué recharge la batterie en navigation. Chaque lever de soleil est un plein.", "c1s": "Solaire 200 W · batterie 1 kWh", "c2t": "Il trouve\nson chemin.", "c2b": "Un pilote automatique marin complet, avec GPS et compas. Tracez la route, lancez — il garde le cap.", "c2s": "Missions par waypoints · retour au départ", "c3t": "Il voit\nce qui l’attend.", "c3b": "L’évitement d’obstacles par lidar lui permet de contourner seul bouées, bateaux et débris.", "c3s": "En développement", "c4t": "Toujours\njoignable.", "c4b": "Radio longue portée près des côtes. Liaisons satellite et cellulaire au large. Toujours à portée de main.", "c4s": "Radio · LTE · Satellite", "c5t": "Deux coques.\nDeux cœurs.", "c5b": "Un propulseur et un pack de batteries dans chaque coque. Équilibré, redondant et protégé contre les algues et les débris.", "c5s": "Double propulsion électrique", "c6t": "De la place pour\nvotre charge utile.", "c6b": "Capteurs, préleveurs, caméras. TERN est le bateau ; la mission vous appartient.", "c6s": "Charge utile : [CAPACITY]", "builtEyebrow": "Construit autrement", "builtTitle": "Imprimé.\nScellé.\nRépété.", "builtP1": "Chaque coque naît sur une imprimante 3D, section par section, puis est scellée à l’époxy. Prochaine étape : un moule réutilisable — pour que chaque TERN se construise plus vite que le précédent.", "builtP2": "Itérer en jours, pas en saisons.", "pill0": "TERN-0 · prototype", "pill1": "TERN-1 · à venir", "misEyebrow": "Mission", "misTitle": "D’abord le lac.\nPuis la côte.", "misTitleAccent": "Puis l’Atlantique.", "s1l": "01 · Maintenant", "s1t": "Eaux intérieures", "s1b": "Essais en eaux abritées. Navigation, énergie et liaisons validées au calme.", "s2l": "02 · Ensuite", "s2t": "Eaux côtières", "s2b": "Houle, marées et trafic. Missions de plusieurs jours au large du Devon.", "s3l": "03 · L’horizon", "s3t": "Traversée océanique", "s3b": "De Plymouth à l’autre rive de l’Atlantique. Sans équipage. Sans carburant. Rien que le soleil.", "usesTitle": "Conçu pour le travail que personne ne veut endurer.", "sciL": "Science", "sciT": "Des semaines de données.\nZéro mal de mer.", "sciB": "Prélèvements d’eau, cartographie des fonds et du littoral, surveillance environnementale de longue durée — pour une fraction du coût d’un navire habité.", "defL": "Défense et sécurité", "defT": "Discret.\nEndurant. Présent.", "defB": "Patrouille, surveillance et connaissance de la situation maritime en eaux côtières — une petite présence électrique qui n’a pas besoin de rentrer la nuit.", "ctaTitle": "Emmenez-le\njusqu’à l’horizon.", "ctaBody": "Nous recherchons des partenaires, un accès à des zones d’essai et des financements pour mener TERN du lac à la haute mer.", "ctaButton": "Nous contacter", "footTagline": "Navire de surface autonome", "footPlace": "Plymouth, Royaume-Uni"}, "es": {"langLabel": "Idioma", "navStory": "Historia", "navPlatform": "Plataforma", "navMission": "Misión", "navUses": "Aplicaciones", "navPartner": "Colabora", "heroEyebrow": "Presentamos TERN-0", "heroTitle": "El mar.\nSin tripulación.", "heroSub": "Un catamarán autónomo impulsado por energía solar. Construido en Plymouth para llegar donde las tripulaciones no pueden — y seguir adelante.", "heroCta": "Colabora con nosotros", "heroLink": "Ver la misión ›", "storyEyebrow": "Por qué «Tern»", "storyTitle": "Lleva el nombre del ave que cruza océanos.", "storyBody": "El charrán ártico realiza la migración más larga del reino animal: de polo a polo, cada año, con poco más que viento y luz solar. TERN nace de la misma idea: ligero, paciente e impulsado por lo que le da el cielo.", "storyNote": "En ucraniano: Крячок.", "numHulls": "cascos", "numThrusters": "propulsores", "numCrew": "tripulantes", "platEyebrow": "Plataforma", "platTitle": "Casco pequeño.\nHorizonte inmenso.", "c1t": "Entra el sol.\nSalen las millas.", "c1b": "Un panel solar a bordo recarga la batería mientras navega. Cada amanecer es un repostaje.", "c1s": "Solar 200 W · batería 1 kWh", "c2t": "Encuentra\nsu propio rumbo.", "c2b": "Un piloto automático marino completo con GPS y brújula. Traza la ruta, pulsa iniciar y mantiene el rumbo.", "c2s": "Misiones por waypoints · regreso a casa", "c3t": "Ve lo que\ntiene delante.", "c3b": "La evasión de obstáculos basada en lidar le permite esquivar boyas, barcos y restos por sí solo.", "c3s": "En desarrollo", "c4t": "Siempre\nal alcance.", "c4b": "Radio de largo alcance cerca de la costa. Enlaces por satélite y red móvil en mar abierto. Siempre a un toque de distancia.", "c4s": "Radio · LTE · Satélite", "c5t": "Dos cascos.\nDos corazones.", "c5b": "Un propulsor y un paquete de baterías en cada casco. Equilibrado, redundante y protegido contra algas y residuos.", "c5s": "Doble propulsión eléctrica", "c6t": "Espacio para\ntu carga útil.", "c6b": "Sensores, muestreadores, cámaras. TERN es el barco; la misión es tuya.", "c6s": "Carga útil: [CAPACITY]", "builtEyebrow": "Construido de otra manera", "builtTitle": "Impreso.\nSellado.\nRepetido.", "builtP1": "Cada casco nace en una impresora 3D, sección a sección, y luego se sella con epoxi. Lo siguiente: un molde reutilizable, para que cada TERN se construya más rápido que el anterior.", "builtP2": "Iterar en días, no en temporadas.", "pill0": "TERN-0 · prototipo", "pill1": "TERN-1 · próximamente", "misEyebrow": "Misión", "misTitle": "Primero el lago.\nLuego la costa.", "misTitleAccent": "Después, el Atlántico.", "s1l": "01 · Ahora", "s1t": "Aguas interiores", "s1b": "Pruebas en aguas resguardadas. Navegación, energía y enlaces probados donde hay calma.", "s2l": "02 · Siguiente", "s2t": "Aguas costeras", "s2b": "Oleaje, mareas y tráfico. Misiones de varios días frente a la costa de Devon.", "s3l": "03 · El horizonte", "s3t": "Travesía oceánica", "s3b": "De Plymouth a la otra orilla del Atlántico. Sin tripulación. Sin combustible. Solo sol.", "usesTitle": "Hecho para el trabajo que nadie quiere aguantar.", "sciL": "Ciencia", "sciT": "Semanas de datos.\nCero mareos.", "sciB": "Muestreo de agua, cartografía del fondo marino y la costa, monitorización ambiental de larga duración, por una fracción del coste de un buque tripulado.", "defL": "Defensa y seguridad", "defT": "Silencioso.\nPersistente. Presente.", "defB": "Patrulla, vigilancia y conocimiento del entorno marítimo en aguas costeras: una presencia pequeña y eléctrica que no necesita volver a puerto por la noche.", "ctaTitle": "Ayúdale a llegar\nal horizonte.", "ctaBody": "Buscamos socios, acceso a zonas de pruebas y financiación para llevar a TERN del lago al mar abierto.", "ctaButton": "Contacta con nosotros", "footTagline": "Vehículo de superficie autónomo", "footPlace": "Plymouth, Reino Unido"}, "uk": {"langLabel": "Мова", "navStory": "Історія", "navPlatform": "Платформа", "navMission": "Місія", "navUses": "Застосування", "navPartner": "Стати партнером", "heroEyebrow": "Представляємо TERN-0", "heroTitle": "Море.\nБез екіпажу.", "heroSub": "Автономний катамаран на сонячній енергії. Створений у Плімуті, щоб іти туди, куди не дістанеться екіпаж, — і не зупинятися.", "heroCta": "Стати партнером", "heroLink": "Про місію ›", "storyEyebrow": "Чому «Tern»", "storyTitle": "Названий на честь птаха, що перетинає океани.", "storyBody": "Полярний крячок здійснює найдовшу міграцію серед усіх тварин — щороку від полюса до полюса, майже лише на вітрі й сонці. TERN побудований на тій самій ідеї: легкий, витривалий і живиться тим, що дає небо.", "storyNote": "Українською — Крячок.", "numHulls": "корпуси", "numThrusters": "рушії", "numCrew": "екіпажу", "platEyebrow": "Платформа", "platTitle": "Малий корпус.\nВеликий горизонт.", "c1t": "Ловить сонце.\nПроходить милі.", "c1b": "Сонячна панель на борту заряджає батарею просто в дорозі. Кожен світанок — це дозаправка.", "c1s": "Сонце 200 Вт · батарея 1 кВт·год", "c2t": "Сам знаходить\nсвій шлях.", "c2b": "Повноцінний морський автопілот із GPS і компасом. Накресліть маршрут, натисніть «старт» — і він триматиме курс.", "c2s": "Місії за точками · повернення додому", "c3t": "Бачить,\nщо попереду.", "c3b": "Уникнення перешкод на основі лідара дає змогу самостійно оминати буї, човни та сміття.", "c3s": "У розробці", "c4t": "Завжди\nна зв’язку.", "c4b": "Радіо великої дальності біля берега. Супутниковий і мобільний зв’язок у відкритому морі. Завжди на відстані одного дотику.", "c4s": "Радіо · LTE · Супутник", "c5t": "Два корпуси.\nДва серця.", "c5b": "По рушію та батарейному блоку в кожному корпусі. Збалансовано, з резервуванням і захистом від водоростей та сміття.", "c5s": "Подвійний електропривод", "c6t": "Місце\nдля навантаження.", "c6b": "Сенсори, пробовідбірники, камери. TERN — це човен, а місія — ваша.", "c6s": "Корисне навантаження: [CAPACITY]", "builtEyebrow": "Збудований інакше", "builtTitle": "Надруковано.\nЗапечатано.\nПовторено.", "builtP1": "Кожен корпус народжується на 3D-принтері, секція за секцією, а потім запечатується епоксидною смолою. Далі — багаторазова форма, щоб кожен наступний TERN будувався швидше за попередній.", "builtP2": "Ітерації за дні, а не за сезони.", "pill0": "TERN-0 · прототип", "pill1": "TERN-1 · наступний", "misEyebrow": "Місія", "misTitle": "Спершу озеро.\nПотім узбережжя.", "misTitleAccent": "Потім Атлантика.", "s1l": "01 · Зараз", "s1t": "Внутрішні води", "s1b": "Випробування в захищених водах. Навігація, живлення та зв’язок — перевірені там, де спокійно.", "s2l": "02 · Далі", "s2t": "Прибережні води", "s2b": "Хвилі, припливи й трафік. Багатоденні місії біля узбережжя Девону.", "s3l": "03 · Горизонт", "s3t": "Перетин океану", "s3b": "З Плімута на інший берег Атлантики. Без екіпажу. Без пального. Лише сонце.", "usesTitle": "Для роботи, яку ніхто не хоче висиджувати.", "sciL": "Наука", "sciT": "Тижні даних.\nЖодної морської хвороби.", "sciB": "Відбір проб води, картографування дна й узбережжя, тривалий екологічний моніторинг — за частку вартості судна з екіпажем.", "defL": "Оборона та безпека", "defT": "Тихий.\nВитривалий. Присутній.", "defB": "Патрулювання, спостереження та морська обізнаність у прибережних водах — невелика електрична присутність, якій не треба повертатися на ніч.", "ctaTitle": "Допоможіть йому\nдосягти горизонту.", "ctaBody": "Ми шукаємо партнерів, доступ до полігонів і грантове фінансування, щоб вивести TERN з озера у відкрите море.", "ctaButton": "Зв’язатися з нами", "footTagline": "Автономне надводне судно", "footPlace": "Плімут, Велика Британія"}};
+(function () {
+  var sel = document.getElementById('tn-lang');
+  function apply(lang) {
+    var d = TN_I18N[lang] || TN_I18N.en;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var v = d[el.getAttribute('data-i18n')];
+      if (v != null) el.textContent = v;
+    });
+    var l = document.querySelector('label[for=tn-lang]');
+    if (l) l.textContent = d.langLabel;
+    sel.value = lang;
+    try { localStorage.setItem('tern-lang', lang); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('tern-lang'); } catch (e) {}
+  var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  var start = TN_I18N[saved] ? saved : (TN_I18N[nav] ? nav : 'en');
+  if (start !== 'en') apply(start); else sel.value = 'en';
+  sel.addEventListener('change', function (e) { apply(e.target.value); });
+})();
+</script>
+</body>
+</html>
